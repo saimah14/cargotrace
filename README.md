@@ -3,7 +3,7 @@
 **Global Shipment Visibility & Tracking Platform**  
 *A web-based shipment management, order lifecycle, and tracking visibility platform*
 
-[Live Application](https://cargotrace-production.up.railway.app/) · [GitHub Repository](https://github.com/saimah14/cargotrace)
+[Live Application](https://cargotrace-saimah.infinityfreeapp.com/login) · [GitHub Repository](https://github.com/saimah14/cargotrace)
 
 ---
 
@@ -13,7 +13,7 @@ Use the following accounts to explore **CargoTrace** according to each user role
 
 | Role | Email | Password |
 | :--- | :--- | :--- |
-| **Administrator** | `admin@cargotrace.test` | `password` |
+| **Administrator** | `admin@cargotrace.test` | `66c2c7852df9dab96192dfbd9a028a28` |
 | **Logistics Operator** | `operator@cargotrace.test` | `password` |
 | **Customer** | `customer@cargotrace.test` | `password` |
 
